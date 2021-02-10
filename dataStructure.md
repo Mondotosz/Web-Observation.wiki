@@ -1,7 +1,7 @@
-# Data structure
+# Structure de données
 
 ## Users
-Usernames cannot be changed and are unique until a cascading update/delete function is implemented
+Les noms d'utilisateurs ne peuvent pas être changés et sont uniques tant qu'une fonction delete/update en cascade n'est pas implémentée.
 
 ```json
 {
@@ -19,7 +19,7 @@ Usernames cannot be changed and are unique until a cascading update/delete funct
 ```
 
 ## Posts
-Ids are unique and not modifiable.
+Les ids de posts sont uniques et non modifiables
 
 ```json
 {
