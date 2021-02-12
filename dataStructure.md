@@ -1,6 +1,7 @@
 # Structure de données
 
 ## Users
+
 Les noms d'utilisateurs ne peuvent pas être changés et sont uniques tant qu'une fonction delete/update en cascade n'est pas implémentée.
 
 ```json
@@ -19,26 +20,28 @@ Les noms d'utilisateurs ne peuvent pas être changés et sont uniques tant qu'un
 ```
 
 ## Posts
+
 Les ids de posts sont uniques et non modifiables
 
 ```json
 {
-    "PostIdHere":{
-        "Owner": "ExampleUsername",
-        "title": "This is a post",
-        "description": "This is description",
-        "coordinates": {
-            "lon": "120.56",
-            "lat": "98.43"
-        },
-        "pictures": [
-            {
-                "path": "PostIdHere-imga.png"
-            },{
-                "path": "PostIdHere-imgb.png"
-            }
-        ],
-        "tags": ""
-    }
+  "PostIdHere": {
+    "Owner": "ExampleUsername",
+    "title": "This is a post",
+    "description": "This is description",
+    "coordinates": {
+      "lon": "120.56",
+      "lat": "98.43"
+    },
+    "pictures": [
+      {
+        "path": "PostIdHere-imga.png"
+      },
+      {
+        "path": "PostIdHere-imgb.png"
+      }
+    ],
+    "tags": ["tag1", "tag2"]
+  }
 }
 ```
