@@ -4,5 +4,6 @@
   - Example : usual nav => Home|Browse|Publish|Account but when called from account management we pass the values => Home|My account|privacy|preferences
 - Optional array variable containing added css/js to be inserted in the template along with the content
 - Start script (best case scenario, it'd use a setting file stating the ip/port to listen on)
-- Customize [bootstrap colors](https://getbootstrap.com/docs/5.0/customize/color/) 
+- Customize [bootstrap colors](https://getbootstrap.com/docs/5.0/customize/color/)
 - Add default icons for missing image links
+- Implement exceptions and try catch blocks
