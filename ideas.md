@@ -7,3 +7,4 @@
 - Customize [bootstrap colors](https://getbootstrap.com/docs/5.0/customize/color/)
 - Add default icons for missing image links
 - Implement exceptions and try catch blocks
+- Check if masonry is still needed
