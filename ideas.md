@@ -8,3 +8,4 @@
 - Add default icons for missing image links
 - Implement exceptions and try catch blocks
 - Check if masonry is still needed
+- Implement toasts with javascript to return error messages in template
