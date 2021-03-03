@@ -10,3 +10,4 @@
 -   Check if masonry is still needed
 -   add an id before saving
 -   Implement toasts with javascript to return error messages in template
+-   use fetch to get post images when editing
