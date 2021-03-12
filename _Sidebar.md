@@ -3,3 +3,5 @@
   * [Cahier des charges](./CahierDesCharges)
   * [Sprint 1](https://github.com/Mondotosz/Web-Observation/projects/1)
     * [Brainstorming](./BrainStorming-Sprint1)
+  * [Sprint 2](https://github.com/Mondotosz/Web-Observation/projects/2)
+* [Definition des tests](./tests.md)
