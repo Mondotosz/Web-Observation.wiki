@@ -11,3 +11,4 @@
 -   add an id before saving
 -   Implement toasts with javascript to return error messages in template
 -   use fetch to get post images when editing
+-   add a see more button next to author name redirecting to trending with filter by author enabled
