@@ -5,4 +5,4 @@
         -   [Brainstorming](./BrainStorming-Sprint1)
     -   [Sprint 2](https://github.com/Mondotosz/Web-Observation/projects/4)
 -   [Definition des tests](./tests)
-    - [1.0.0 #1](./tests/1.0.0_test_1)
+    - [1.0.0 #1](./1.0.0_test_1)
